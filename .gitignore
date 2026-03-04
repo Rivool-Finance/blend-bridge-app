@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+.DS_Store
+grant-material/
+
+# Claude / AI tooling
+.claude/
+.agents/
+CLAUDE.md
+REFACTORING.md
+
+# Root-level grant documents
+/*.html
+/*.pdf
