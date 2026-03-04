@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  /* Brand */
+  --color-brand: #0541FE;
+  --color-brand-dark: #032FCC;
+  --color-brand-light: #EFF3FF;
+  --color-brand-subtle: #D9E2FF;
+
+  /* Surfaces */
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F8F9FC;
+  --color-surface-muted: #F1F3F9;
+
+  /* Text */
+  --color-foreground: #0A0A0A;
+  --color-secondary: #333333;
+  --color-muted: #6B7280;
+  --color-subtle: #9CA3AF;
+
+  /* Borders */
+  --color-divider: #E5E7EB;
+  --color-divider-light: #F0F0F5;
+
+  /* Semantic */
+  --color-success: #16A34A;
+  --color-success-light: #F0FDF4;
+  --color-danger: #DC2626;
+  --color-danger-light: #FEF2F2;
+  --color-warning: #D97706;
+  --color-warning-light: #FFFBEB;
+  --color-info: #2563EB;
+  --color-info-light: #EFF6FF;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-surface-alt);
+    color: var(--color-foreground);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  select,
+  input[type="text"],
+  input[type="number"] {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-divider);
+    border-radius: 12px;
+    padding: 0.625rem 0.875rem;
+    color: var(--color-foreground);
+    font-size: 0.875rem;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+
+  select:focus,
+  input[type="text"]:focus,
+  input[type="number"]:focus {
+    border-color: var(--color-brand);
+    box-shadow: 0 0 0 3px rgba(5, 65, 254, 0.1);
+  }
+
+  select option {
+    background-color: var(--color-surface);
+  }
+}
+
+/* Animations */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out both;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.5s ease-out both;
+}
+
+.animate-fade-in-delay-1 { animation-delay: 0.08s; }
+.animate-fade-in-delay-2 { animation-delay: 0.16s; }
+.animate-fade-in-delay-3 { animation-delay: 0.24s; }
+.animate-fade-in-delay-4 { animation-delay: 0.32s; }
